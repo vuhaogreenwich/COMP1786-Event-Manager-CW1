@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166414687354",
+    "project_id": "eventmanagercomp1786-6acd3",
+    "storage_bucket": "eventmanagercomp1786-6acd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166414687354:android:507eb403e50497c8f16fc3",
+        "android_client_info": {
+          "package_name": "com.example.eventmanageradmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhjRVzM5m3XsQu3reQgdBrx-yajIE0xw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
